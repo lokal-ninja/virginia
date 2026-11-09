@@ -1,6 +1,6 @@
 ---
 title: Mappsville
 url: /mappsville/
-latitude: 37.844
-longitude: -75.568
+latitude: 37.846
+longitude: -75.567
 ---
