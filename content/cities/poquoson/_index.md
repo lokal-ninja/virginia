@@ -1,6 +1,6 @@
 ---
 title: Poquoson
 url: /poquoson/
-latitude: 37.12
-longitude: -76.393
+latitude: 37.128
+longitude: -76.391
 ---
